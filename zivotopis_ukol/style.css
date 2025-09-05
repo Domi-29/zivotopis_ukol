@@ -1,0 +1,90 @@
+/* Celý dokument */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5fdfc;
+  color: #03312e;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+/* Jméno */
+h1 {
+  font-size: 2.2em;
+  color: #026873;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+/* Profilová fotka */
+img {
+  display: block;
+  margin: 10px auto 20px;
+  border-radius: 50%;
+  border: 3px solid #20a39e;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+/* Odkazy */
+a {
+  color: #20a39e;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Sekce */
+section {
+  margin-bottom: 25px;
+  padding: 15px;
+  background: #e6fffa;
+  border-left: 5px solid #20a39e;
+  border-radius: 8px;
+}
+
+/* Nadpisy sekcí */
+h2 {
+  color: #026873;
+  font-size: 1.4em;
+  margin-bottom: 10px;
+  border-bottom: 2px dashed #20a39e;
+  padding-bottom: 3px;
+}
+
+/* Tabulka */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th,
+td {
+  border: 1px solid #20a39e;
+  padding: 8px;
+  text-align: left;
+}
+th {
+  background: #20a39e;
+  color: #fff;
+}
+
+/* Seznamy */
+ul {
+  list-style-type: "✦ ";
+  margin-left: 20px;
+  padding-left: 10px;
+}
+li {
+  margin-bottom: 6px;
+}
+
+/* Hover efekt na sekce */
+section:hover {
+  background: #d4fdf7;
+  transition: background 0.3s ease-in-out;
+}
